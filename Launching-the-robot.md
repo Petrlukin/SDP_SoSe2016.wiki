@@ -13,9 +13,9 @@
 
 ## Charging the robot
 
-**The robot should be always plugged in, except you are going to move it a lot**
+**The robot should be always plugged in, except you are going to move it a lot.**
 
-**The voltage has to be in range between 55.1 - 55.9**
+**The voltage has to be in range between 55.1 - 55.9 volts**
 
 If you want to plug the robot in : 
 
