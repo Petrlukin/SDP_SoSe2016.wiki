@@ -11,3 +11,4 @@ You need only 3 terminals to run it.
 3. Run the desired node 
     * roslaunch sdp_egomapping demo.launch
     * roslaunch sdp_allomapping demo.launch
+    * roslaunch cob_teleop teleop_keyboard.launch
