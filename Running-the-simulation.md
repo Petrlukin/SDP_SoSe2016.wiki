@@ -3,9 +3,9 @@ The following steps are essentials to run simulation of implemented nodes and vi
 1.  Run the roscore - roscore
 
 2. Launch
-**simulation drivers  - roslaunch mdr_bringup_sim robot.launch
-**the robot itself  - roslaunch mdr_bringup robot.launch
+    *simulation drivers  - roslaunch mdr_bringup_sim robot.launch
+    *the robot itself  - roslaunch mdr_bringup robot.launch
 
 3. Run the desired node 
-** roslaunch sdp_egomapping demo.launch
-** roslaunch sdp_allomapping demo.launch
+    * roslaunch sdp_egomapping demo.launch
+    * roslaunch sdp_allomapping demo.launch
