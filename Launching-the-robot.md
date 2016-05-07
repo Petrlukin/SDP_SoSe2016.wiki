@@ -1,5 +1,5 @@
 ## How to turn the robot on
-**Using the robot is allowed only if there are 2 students or more**
+**Using the robot is allowed only if there are 2 students or more. One student has to be always ready to press emergency stop button.**
 
 1. Release emergency stop button on a remote controller.
 
