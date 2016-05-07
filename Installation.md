@@ -4,11 +4,14 @@ At first, you need to
 ## Cloning and compiling SDPSS2016 
 1. Clone the repository:
 
-    cd ~/catkin_ws/src; 
+    cd ~/catkin_ws/src
+
     git clone git@github.com:oarriaga/SDP_SoSe2016.git
+
 2. Install the default node for depthimage_to_laserscan:
 
     sudo apt-get install ros-indigo-depthimage-to-laserscan
+
 3. Install the default node for gmapping:
 
     sudo apt-get install ros-indigo-slam-gmapping
