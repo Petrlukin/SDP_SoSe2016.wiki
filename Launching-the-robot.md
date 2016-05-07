@@ -14,18 +14,27 @@
 ## Charging the robot
 
 **The robot should be always plugged in, except you are going to move it a lot**
+
 **The voltage has to be in range between 55.1 - 55.9**
 
 If you want to plug the robot in : 
+
 1. Turn on the current converter.
+
 2. Check if voltage is in range between 55.1 - 55.9.
+
 3. Adjust voltage if needed using rough and fine calibration regulators.
+
 4. Rotate a current regulator to set current to 0.
+
 5. Plug the robot in.
 
 If you want to unplug the robot: 
+
 1. Rotate a current regulator wheel to set current to 0.
+
 2. Unplug the robot.
+
 3. Don't forget to plug it in after you finished.
 
 
