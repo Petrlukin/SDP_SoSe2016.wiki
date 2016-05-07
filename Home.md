@@ -1,7 +1,7 @@
 Welcome to the SDPSS2016 wiki!
 
 ***
-[[Installation]]
+[[Installation of SDPSS2016 software]]
 
 [[Launching the robot]]
 
