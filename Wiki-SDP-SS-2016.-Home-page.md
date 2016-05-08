@@ -15,5 +15,5 @@ This page is written to help you to utilize all needed software and run in simul
 
 [[Running the nodes on the robot ]]
 
-[[Running the robot]]
+[[Launching the robot]]
 
