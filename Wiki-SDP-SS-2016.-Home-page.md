@@ -9,9 +9,10 @@ This page is written to help you to utilize all needed software and run in simul
 
 [[Installation of SDPSS2016 software]]
 
-[[Launching the robot]]
 
-[[Running the nodes]]
 
+[[Running the nodes in simulation]]
+
+[[Running the nodes on the robot ]]
 [[Running the robot]]
 
