@@ -3,6 +3,7 @@ The following steps are essentials to run simulation of implemented nodes and vi
 You need only 3 terminals to run it.
 
 1.  Run the roscore
+
     roscore
 
 2. Launch simulation drivers
