@@ -13,8 +13,10 @@ This page is written to help you to utilize all needed software and run in simul
 
 [[Running the nodes in simulation]]
 
+[[Launching the robot]]
+
 [[Running the nodes on the robot ]]
 
-[[Launching the robot]]
+
 
 
