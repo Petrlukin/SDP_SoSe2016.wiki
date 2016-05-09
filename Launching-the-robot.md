@@ -6,9 +6,9 @@
 2. Release 2 emergency stop buttons on the sides of the Jenny.
 
 3. Press the button on the remote controller when the light is green.
-
+![The button](https://i.imgsafe.org/9241859.jpg)
 4. Turn the key clockwise and hold until you hear "click".
-
+![The key position](https://i.imgsafe.org/2b2e1aa.jpg)
 5. Robot is ready to operate.
 
 ## Charging the robot
@@ -24,7 +24,7 @@ If you want to plug the robot in :
 2. Check if voltage is in range between 55.1 - 55.9.
 
 3. Adjust voltage if needed using rough and fine calibration regulators.
-
+![Current regulator](https://i.imgsafe.org/53cae37.jpg)
 4. Rotate a current regulator to set current to 0.
 
 5. Plug the robot in.
